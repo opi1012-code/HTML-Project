@@ -1,7 +1,7 @@
 *{
     margin:0;
     font-family: arial;
-    border: border-box;
+
 
 }
 
@@ -47,8 +47,6 @@ font-size:1rem;
 }
 .nav-address{
     height: 50px;
-
-    margin-left:300px;
 }
 /* box3 */
 .nav-search{
@@ -236,60 +234,104 @@ ul a{
 .copyright{
      padding-top: 5px;
 }
-@media (max-width: 480px) {
+/* responsive design */
 
-    body {
-        width: 100%;
-        overflow-x: hidden;
-    }
+/* Mobile Responsive */
 
+@media screen and (max-width: 600px) {
+
+    /* Main Navbar */
     .navber {
-        width: 100%;
         height: auto;
-        flex-wrap: wrap;
-        padding: 8px;
-        gap: 10px;
-    }
-
-    .nav-search {
-        width: 100%;
-        margin: 0;
-    }
-
-    .panel {
-        width: 100%;
-        height: auto;
-        flex-wrap: wrap;
-        padding: 10px;
-    }
-
-    .hero-section {
-        width: 100%;
-        height: 180px;
-    }
-
-    .shop-section {
-        width: 100%;
         display: flex;
         flex-wrap: wrap;
-        gap: 10px;
+        justify-content: space-between;
         padding: 10px;
+        gap: 10px;
     }
 
-    .box {
-        width: 100%;
-        height: 350px;
-        margin: 0;
+    /* Logo */
+    .nav-logo {
+        width: 80px;
+        height: 50px;
     }
 
-    .box-img {
-        width: 100%;
-        height: 280px;
+    /* Hide Address */
+    .nav-address {
+        display: none;
     }
 
-    .foot-panel2 {
+    /* Hide Sign in */
+    .nav-signin {
+        display: none;
+    }
+
+    /* Hide Returns */
+    .nav-return {
+        display: none;
+    }
+
+    /* Search Bar */
+    .nav-search {
         width: 100%;
+        height: 40px;
+        order: 3;
+    }
+
+    .search-input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    /* Cart */
+    .cart {
+        height: 50px;
+    }
+
+    /* Panel */
+    .panel {
+        height: 40px;
+    }
+
+    .menu-option,
+    .menu-op {
+        display: none;
+    }
+    .hero-msg{
+        height:100px;
+    }
+.shop-section {
+    display: flex;
+   
+    background-color: #e2e7e6;
+    flex-wrap: wrap;
+}
+
+.box {
+      
+        width: 100%;
+    
+}
+ .foot-panel2 {
+        display: flex;
+        flex-wrap: nowrap;
+        justify-content: space-evenly;
         height: auto;
-        flex-wrap: wrap;
+        padding: 20px 5px;
     }
+
+    .foot-panel2 ul {
+        width: 25%;
+        margin: 0;
+        padding: 0 3px;
+    }
+
+    .foot-panel2 a {
+        font-size: 9px;
+    }
+
+    .foot-panel2 ul p {
+        font-size: 10px;
+    }
+
 }
